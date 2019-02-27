@@ -14,7 +14,7 @@ This is different from an Accelerator or Incubator. We start earlier in the proc
 
 There are several topics that are focus points for each meetup. These are developed and expanded upon by the community, as we build out our knowledge and capabilities in each of these areas.  Feel free to join our community!
 
-* Mindset - Understanding the Reactor culture, focusing outward to help others - You must attend one of these prior to attending other meetings.
+* [Mindset](meetup-mindset) - Understanding the Reactor culture, focusing outward to help others - You must attend one of these prior to attending other meetings.
 * Planning - Agile-fu - planning work in technology is hard. Let’s help everybody improve.
 * Leadership - Understanding the roles of your organization in leadership, and where you and your teammates fit, plus where you may need assistance.
 * Technology: Platform - Infrastructure, Policies and Deployments are the longest pole in most tech startups.
